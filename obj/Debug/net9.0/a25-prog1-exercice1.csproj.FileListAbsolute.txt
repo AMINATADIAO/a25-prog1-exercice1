@@ -1,0 +1,15 @@
+C:\Users\DELL\Desktop\session automne 2025\Prog1\a25-prog1-exercice1\bin\Debug\net9.0\a25-prog1-exercice1.exe
+C:\Users\DELL\Desktop\session automne 2025\Prog1\a25-prog1-exercice1\bin\Debug\net9.0\a25-prog1-exercice1.deps.json
+C:\Users\DELL\Desktop\session automne 2025\Prog1\a25-prog1-exercice1\bin\Debug\net9.0\a25-prog1-exercice1.runtimeconfig.json
+C:\Users\DELL\Desktop\session automne 2025\Prog1\a25-prog1-exercice1\bin\Debug\net9.0\a25-prog1-exercice1.dll
+C:\Users\DELL\Desktop\session automne 2025\Prog1\a25-prog1-exercice1\bin\Debug\net9.0\a25-prog1-exercice1.pdb
+C:\Users\DELL\Desktop\session automne 2025\Prog1\a25-prog1-exercice1\obj\Debug\net9.0\a25-prog1-exercice1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\session automne 2025\Prog1\a25-prog1-exercice1\obj\Debug\net9.0\a25-prog1-exercice1.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\session automne 2025\Prog1\a25-prog1-exercice1\obj\Debug\net9.0\a25-prog1-exercice1.AssemblyInfo.cs
+C:\Users\DELL\Desktop\session automne 2025\Prog1\a25-prog1-exercice1\obj\Debug\net9.0\a25-prog1-exercice1.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\session automne 2025\Prog1\a25-prog1-exercice1\obj\Debug\net9.0\a25-prog1-exercice1.sourcelink.json
+C:\Users\DELL\Desktop\session automne 2025\Prog1\a25-prog1-exercice1\obj\Debug\net9.0\a25-prog1-exercice1.dll
+C:\Users\DELL\Desktop\session automne 2025\Prog1\a25-prog1-exercice1\obj\Debug\net9.0\refint\a25-prog1-exercice1.dll
+C:\Users\DELL\Desktop\session automne 2025\Prog1\a25-prog1-exercice1\obj\Debug\net9.0\a25-prog1-exercice1.pdb
+C:\Users\DELL\Desktop\session automne 2025\Prog1\a25-prog1-exercice1\obj\Debug\net9.0\a25-prog1-exercice1.genruntimeconfig.cache
+C:\Users\DELL\Desktop\session automne 2025\Prog1\a25-prog1-exercice1\obj\Debug\net9.0\ref\a25-prog1-exercice1.dll
